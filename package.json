@@ -1,0 +1,25 @@
+{
+  "name": "git-digest",
+  "version": "0.1.0",
+  "description": "Generate human-readable summaries of what changed in a git repo — features, bugs, hot files, active contributors",
+  "type": "module",
+  "bin": {
+    "git-digest": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["git", "cli", "summary", "digest", "changelog", "analytics", "developer-tools"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/autonsol/git-digest.git"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  }
+}
